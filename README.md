@@ -6,6 +6,30 @@ A personal interview preparation tracker built with React and Tailwind CSS. Orga
 
 ---
 
+## 📸 Screenshots
+
+### 🏠 Dashboard
+
+![Dashboard](./screenshots/Dashboard.png)
+
+### 📚 Questions
+
+![Questions](./screenshots/Questions.png)
+
+### 🧠 Quiz
+
+![Quiz](./screenshots/Quiz.png)
+
+### 🏬 Companies
+
+![Companies](./screenshots/Companies.png)
+
+### ⚙️ Settings
+
+![Settings](./screenshots/Settings.png)
+
+---
+
 ## ✨ Features
 
 - 📚 **Question Bank** — Full CRUD with category, difficulty, status tracking
